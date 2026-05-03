@@ -1,0 +1,9 @@
+{
+  "name": "omninomics-v509-decision-mode-ab-tester",
+  "version": "5.0.9",
+  "private": true,
+  "scripts": {
+    "build": "echo Static deployment - public output ready"
+  },
+  "dependencies": {}
+}
